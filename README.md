@@ -27,7 +27,7 @@ I'm [Ryan Leibbrand](in/ryan-leibbrand-b143773a6) a 17 year old Software Develop
 
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/your-username/your-username/main/dist/pet.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/your-username/your-username/main/dist/pet-light.svg">
-  <img alt="my github pet" src="https://raw.githubusercontent.com/your-username/your-username/main/dist/pet.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rydbyte/rydbyte/main/dist/pet.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rydbyte/rydbyte/main/dist/pet-light.svg">
+  <img alt="my github pet" src="https://raw.githubusercontent.com/rydbyte/rydbyte/main/dist/pet.svg" width="100%">
 </picture>
