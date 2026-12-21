@@ -24,7 +24,9 @@ I'm [Ryan Leibbrand](in/ryan-leibbrand-b143773a6) a 17 year old Software Develop
 ![JetBrains](https://img.shields.io/badge/JetBrains-orange?style=flat&logo=jetbrains&logoColor=white)
 
 ## :page_facing_up: Some Projects
-
+[Android EReader: Novelisk](https://github.com/rydbyte/Novelisk)
+[Winforms Music Player: WinMusic](https://github.com/rydbyte/Music-Player)
+[Linux Widget Overlay: Glanz](https://github.com/rydbyte/Glanz)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rydbyte/rydbyte/main/dist/pet.svg">
